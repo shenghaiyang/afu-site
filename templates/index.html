@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>{{ section.title }}</title>
+  {% if section.description %}<meta name="description" content="{{ section.description }}">{% endif %}
+  <link rel="stylesheet" href="{{ get_url(path='style.css') }}">
+  {% for t in section.translations %}
+  <link rel="alternate" hreflang="{{ t.lang }}" href="{{ t.permalink }}">
+  {% endfor %}
+</head>
+<body>
+  <div class="shell">
+    <header class="site-header">
+      <a class="brand" href="{{ section.permalink }}">{{ section.title }}</a>
+      <nav class="langs" aria-label="Language">
+        {% for t in section.translations %}
+        <a href="{{ t.permalink }}"{% if t.lang == lang %} aria-current="page"{% endif %}>
+          {% if t.lang == "zh" %}中文{% else %}English{% endif %}
+        </a>
+        {% endfor %}
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="home">
+        <div class="home-head">
+          <h1>{{ section.title }}</h1>
+          {% if section.description %}<p>{{ section.description }}</p>{% endif %}
+        </div>
+
+        <ul class="docs">
+          {% for page in section.pages %}
+          <li>
+            <a href="{{ page.permalink }}">
+              <span>{{ page.title }}</span>
+              <span class="doc-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+    </main>
+
+    <footer class="foot">© {{ now() | date(format="%Y") }} {{ section.extra.copyright }}</footer>
+  </div>
+</body>
+</html>

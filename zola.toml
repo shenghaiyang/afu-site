@@ -1,0 +1,17 @@
+base_url = "https://afu.shenghaiyang.com"
+title = "Afu Toolbox"
+description = "Privacy Policy and Terms of Service for Afu Toolbox"
+default_language = "zh"
+compile_sass = true
+build_search_index = false
+
+[markdown]
+
+[markdown.highlighting]
+theme = "catppuccin-mocha"
+
+[languages]
+
+[languages.zh]
+
+[languages.en]
