@@ -17,7 +17,7 @@ We grant you a personal, non-exclusive, non-transferable license to use the App 
 
 ## 3. Services
 
-The App provides tools including QR scanning and generation, compass, flashlight, unit conversion, age calculation, random numbers, BMI calculation, and bill splitting. All tools run on your device. We may add, change, or remove features in future versions.
+The App provides tools including QR scanning and generation, compass, flashlight, unit conversion, age calculation, random numbers, and bill splitting. All tools run on your device. We may add, change, or remove features in future versions.
 
 ## 4. Use Rules
 
@@ -33,7 +33,7 @@ The App and its interface, icons, text, and code are owned by us or the respecti
 ## 6. Disclaimer
 
 1. The App is provided "as is" and "as available". We work to keep it stable and accurate, but we do not guarantee uninterrupted or error-free operation.
-2. Results from the App (including unit conversion, age, BMI, bill splitting, and random numbers) are for reference only and do not constitute medical, health, legal, financial, or other professional advice. BMI results must not be used to diagnose or treat any condition.
+2. Results from the App (including unit conversion, age, bill splitting, and random numbers) are for reference only and do not constitute medical, health, legal, financial, or other professional advice.
 3. The flashlight's flashing modes may not be suitable for people with photosensitivity. Avoid looking directly at the light, and be mindful of device heat and battery use.
 4. Third-party websites or content opened through QR codes are the responsibility of those third parties. We do not control them and are not liable for them.
 5. To the extent permitted by applicable law, we are not liable for indirect, incidental, or consequential damages arising from the use of, or inability to use, the App.

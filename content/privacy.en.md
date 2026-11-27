@@ -23,7 +23,7 @@ The following information stays on your device and is not accessible to us:
 | Information | Where it comes from | Storage and deletion |
 | --- | --- | --- |
 | QR content and generated content | Scanning or generating QR codes | Saved to a local database when history is enabled; can be deleted individually or cleared in the App; removed when the App is uninstalled |
-| Tool inputs and results | Unit conversion, age, BMI, bill splitting, random numbers | Used in memory for calculation only; not saved or uploaded |
+| Tool inputs and results | Unit conversion, age, bill splitting, random numbers | Used in memory for calculation only; not saved or uploaded |
 | Camera frames | Scanning QR codes | Processed in real time; not recorded, saved, or uploaded |
 | Location | Compass coordinates, altitude, and true north | Used in the foreground only; not stored or uploaded |
 | Images you select | Picking a photo to recognize a QR code | Only the image you select is processed; the App does not access the rest of your photo library |
